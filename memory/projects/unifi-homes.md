@@ -110,3 +110,7 @@
 - Change: minimum signal (min RSSI) on 5 and 6 GHz from -75 to **-82 dBm** on Entrance, Master Bedroom and Ali AP. JR AP left at -80 (Jr's room setting). 2.4 GHz stays -78.
 - Already on: fast roaming (802.11r), BSS transition (802.11v), WPA3, MLO on RWC.
 - Next step if drops continue: turn off MLO on RWC (known to hurt roaming on some phones).
+
+## Quick sanity check 1 Dec 2026 (both homes)
+- Doha: all green. UDM restarted Sat 28 Nov ~03:15 Doha (overnight update to UniFi OS 6.1.7), Network app 11.1.61. 4 APs on 1 Gbps, channels as planned, min RSSI -82 (5/6 GHz) in place. 19 Wi-Fi clients, none below -70 dBm. 4 PIA tunnels connected, VPN rules unchanged (new disabled user rule "qcharity"). Speed test 06:06: 811/1002 Mbps. Port 3 errors +~10k in 12 days (negligible). Line: 5 short 1-4% loss blips in 24 h.
+- Verdun: Monday 30 Nov speed test failed (0/0); re-ran on 1 Dec: 291/143 Mbps. OGERO 22 s drop at 05:05 Beirut on 1 Dec (packet loss 04:40-05:05). TV Room, Rooms, Entrance APs restarted together ~28 h before (Linksys switch side); Office AP and UDM not.
