@@ -11,7 +11,7 @@
   | Entrance | U7 Pro | ch 1 / 20 | ch 36 / 80 | (see below) |
   | JR AP | U7 Pro Wall | ch 11 / 20 | ch 52 / 80 | (see below) |
   | Master Bedroom | U7 Pro Wall | ch 1 / 20 | ch 149 / 80 | (see below) |
-  | Ali AP | U7 Pro | ch 6 / 20 | ch 100 / 80 (DFS; radar moved it to 132/40 once) | (see below) |
+  | Ali AP | U7 Pro | ch 6 / 20 | ch 36 / 80 (was 100, radar) (DFS; radar moved it to 132/40 once) | (see below) |
 - 6 GHz (since 19 Nov, 80 MHz fixed; Qatar allows ch 1-93 only): JR 5, Ali 21, Master Bedroom 37, Entrance 69.
 - Min RSSI: −78 dBm (2.4), −75 dBm (5/6). Min data rate 12 Mbps (RWC, JR), 6 Mbps (IOT). Fast roaming on.
 - Wi-Fi networks: RWC, JR (WPA3, MLO on, all bands), IOT (2.4 GHz WPA2).
