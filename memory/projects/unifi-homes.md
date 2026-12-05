@@ -114,3 +114,8 @@
 ## Quick sanity check 1 Dec 2026 (both homes)
 - Doha: all green. UDM restarted Sat 28 Nov ~03:15 Doha (overnight update to UniFi OS 6.1.7), Network app 11.1.61. 4 APs on 1 Gbps, channels as planned, min RSSI -82 (5/6 GHz) in place. 19 Wi-Fi clients, none below -70 dBm. 4 PIA tunnels connected, VPN rules unchanged (new disabled user rule "qcharity"). Speed test 06:06: 811/1002 Mbps. Port 3 errors +~10k in 12 days (negligible). Line: 5 short 1-4% loss blips in 24 h.
 - Verdun: Monday 30 Nov speed test failed (0/0); re-ran on 1 Dec: 291/143 Mbps. OGERO 22 s drop at 05:05 Beirut on 1 Dec (packet loss 04:40-05:05). TV Room, Rooms, Entrance APs restarted together ~28 h before (Linksys switch side); Office AP and UDM not.
+
+## Security review 5 Dec 2026 (no changes made)
+- Both: IPS in prevent mode with all threat categories, family DNS filter, auto firmware updates at 3 am, 0 incoming connections from the internet in 30 days, 0 high/medium-risk flows, double NAT behind ISP router.
+- Doha: no port forwards, UPnP off, RWC/JR WPA3 + PMF required. Weak points: smart-home devices (IOT Wi-Fi) share the same LAN as phones/computers (no separate VLAN); custom allow rule "Allow Novo cinema".
+- Verdun open items (offered, awaiting OK): ~300 stale "IPS Deny List / Block Traffic from 192.168.2.109" rules (from Ali's old phones, 2023-24) that block any new device given .109 (an Apple Watch was cut off 16-17 Nov); plus rules for .110 and .7. UPnP on (secure mode). Port forward 8888 -> Ubisys G1 (192.168.2.121). Wi-Fi WPA2 only (no WPA3, PMF off). Device SSH on with password at both homes.
