@@ -125,3 +125,10 @@
 ## Roaming check 5 Dec 2026 (Tania Z Fold 8 + Ali iPhone 17)
 - Tania Z Fold 8 has BOTH RWC and JR saved (same password on both). It keeps hopping between the two networks (8 switches in 2 days); each switch uses a different private MAC/IP, so calls and apps drop and the phone falls back to 4G/5G. Within one network it roams fine (94 roams, 802.11r working). Fix: forget JR on her phone (user action). No settings changed.
 - Ali iPhone 17: 118 smooth roams, 5 drops in 48 h, all at Entrance AP / weak signal (-84 to -94) and with long gaps = leaving or arriving home. Phones hold 6 GHz down to -85/-94. Next step if in-house drops continue: turn off MLO on RWC.
+
+## Disconnect check 5 Dec 2026 (both homes, last 24 h)
+- Doha Ali AP 5 GHz ch 100 (DFS): radar Fri 17:17 and 18:29-18:35 -> forced to 136, then 48, back to 100 at 02:01 Sat; clients on that radio drop each time. Proposed: move Ali AP 5 GHz to ch 36/80 (shares with Entrance, the AP it roams with least; 5 GHz airtime only 1-2%). NOT applied (blocked, awaiting user OK).
+- All APs in both homes auto-updated to 8.9.3 Sat ~03:06-03:17 -> every device reconnected once.
+- Tania Fold still joined JR at 17:10 Sat (2 KB, brief) -> JR may have come back via Samsung Cloud sync; recheck.
+- PS5s: rest-mode reconnects + firmware night; Jr PS5 signal -68 to -83 on JR AP 5 GHz (weak, room without cable).
+- Verdun: CableVision box drops every 1-3 h with good signal (standby, normal); unknown random-MAC device 6a:17:ba:e5:eb:a1 tries RWC at -82 to -95 dBm for ~30 s (edge of coverage).
