@@ -133,3 +133,4 @@
 - PS5s: rest-mode reconnects + firmware night; Jr PS5 signal -68 to -83 on JR AP 5 GHz (weak, room without cable).
 - Verdun: CableVision box drops every 1-3 h with good signal (standby, normal); unknown random-MAC device 6a:17:ba:e5:eb:a1 tries RWC at -82 to -95 dBm for ~30 s (edge of coverage).
 - 5 Dec 2026 ~17:30 Doha: Ali AP 5 GHz moved from ch 100 (DFS, radar) to ch 36 / 80 MHz (user OK). Confirmed live, clients reconnected. Doha 5 GHz plan now: Entrance 36, JR AP 52 (DFS), Master 149, Ali AP 36.
+- 5 Dec 2026 ~17:55 Doha: MLO turned OFF on RWC (JR unchanged) to stop ping-pong roaming (Tania Fold ~70 roams/6 h, holding 6 GHz to -94/-97). Phones stayed connected (no drop), still Wi-Fi 7 (802.11be) single-link. Tania's JR hopping stopped after 17:16 when she forgot JR. Re-check roam counts later; switch MLO back on if no improvement.
