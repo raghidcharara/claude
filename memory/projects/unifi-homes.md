@@ -121,3 +121,7 @@
 - Verdun open items (offered, awaiting OK): ~300 stale "IPS Deny List / Block Traffic from 192.168.2.109" rules (from Ali's old phones, 2023-24) that block any new device given .109 (an Apple Watch was cut off 16-17 Nov); plus rules for .110 and .7. UPnP on (secure mode). Port forward 8888 -> Ubisys G1 (192.168.2.121). Wi-Fi WPA2 only (no WPA3, PMF off). Device SSH on with password at both homes.
 - **Applied 5 Dec 2026 (Verdun, user OK):** deleted all 312 stale IPS block rules (no custom firewall rules left); UPnP + NAT-PMP off; Ubisys port forward 8888 disabled (not deleted); RWC and RWC Guest now WPA2/WPA3 mixed, PMF optional; device SSH off. Originals saved in scratchpad sec_* folder. Doha SSH still on; Doha smart-home VLAN still only a suggestion.
 - 5 Dec 2026: Verdun WireGuard remote-access VPN server ("RWC Verdun DMP", port 51820) switched off at user's request (not deleted).
+
+## Roaming check 5 Dec 2026 (Tania Z Fold 8 + Ali iPhone 17)
+- Tania Z Fold 8 has BOTH RWC and JR saved (same password on both). It keeps hopping between the two networks (8 switches in 2 days); each switch uses a different private MAC/IP, so calls and apps drop and the phone falls back to 4G/5G. Within one network it roams fine (94 roams, 802.11r working). Fix: forget JR on her phone (user action). No settings changed.
+- Ali iPhone 17: 118 smooth roams, 5 drops in 48 h, all at Entrance AP / weak signal (-84 to -94) and with long gaps = leaving or arriving home. Phones hold 6 GHz down to -85/-94. Next step if in-house drops continue: turn off MLO on RWC.
