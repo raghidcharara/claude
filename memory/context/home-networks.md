@@ -8,7 +8,7 @@
 - Access points (WiFi 7, all wired via an unmanaged switch on UDM **port 3**):
   | AP | Model | 2.4 GHz | 5 GHz | 6 GHz |
   |----|-------|---------|-------|-------|
-  | Entrance | U7 Pro | ch 1 / 20 | ch 36 / 80 | (see below) |
+  | Entrance | U7 Pro | ch 6 / 20 (was 1) | ch 36 / 80 | (see below) |
   | JR AP | U7 Pro Wall | ch 11 / 20 | ch 52 / 80 | (see below) |
   | Master Bedroom | U7 Pro Wall | ch 1 / 20 | ch 149 / 80 | (see below) |
   | Ali AP | U7 Pro | ch 6 / 20 | ch 36 / 80 (was 100, radar) (DFS; radar moved it to 132/40 once) | (see below) |
